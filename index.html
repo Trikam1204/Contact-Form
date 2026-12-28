@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Contact Us</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="contact-form-container">
+        <form>
+            <h1>Contact Us</h1>
+            <div class="input-group">
+            <label>Name:</label>
+                <div class="input-icon">
+                <i class="fas fa-user"></i>
+                <input type="text" required placeholder="Your Name">
+                 </div>
+            </div>
+
+            <div class="input-group">
+            <label>Email:</label>
+                <div class="input-icon">
+                <i class="fas fa-envelope"></i>
+                <input type="email" required placeholder="example@email.com">
+                </div>
+            </div>
+    
+        <div class="input-group">
+            <label>Phone Number:</label>
+            <div class="input-icon">
+                <i class="fas fa-phone"></i>
+                <select required>
+                    <option value="+1">+1 (US/Canada)</option>
+                    <option value="+44">+44 (UK)</option>
+                    <option value="+91">+91 (India)</option>
+                    <option value="+61">+61 (Australia)</option>
+                    <option value="+81">+81 (Japan)</option>
+                </select>
+                <input type="number" required placeholder="123-456-7890">
+            </div>
+        </div>
+
+        <div class="input-group">
+             <label>Time-Zone</label>
+            <div class="input-icon">
+                <i class="fas fa-globe"></i>
+                <select required>
+                    <option value="EST">EST</option>
+                    <option value="CST">CST</option>
+                    <option value="MST">MST</option>
+                    <option value="PST">PST</option>
+                    <option value="GMT">GMT</option>
+                    <option value="CET">CET</option>
+                    <option value="IST">IST</option>
+                    <option value="JST">JST</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="input-group">
+            <label>Preferred Time</label>
+            <div class="input-icon">
+                <i class="fas fa-clock"></i>
+                <select required>
+                    <option value="1">1</option>
+                    <option value="2">2</option>
+                    <option value="3">3</option>
+                    <option value="4">4</option>
+                    <option value="5">5</option>
+                    <option value="6">6</option>
+                    <option value="7">7</option>
+                    <option value="8">8</option>
+                    <option value="9">9</option>
+                    <option value="10">10</option>
+                    <option value="11">11</option>
+                    <option value="12">12</option>
+                </select>
+
+                <select required>
+                    <option value="00">00</option>
+                    <option value="15">15</option>
+                    <option value="30">30</option>
+                    <option value="45">45</option>
+                </select>
+
+                <select required>
+                    <option value="AM">AM</option>
+                    <option value="PM">PM</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="input-group">
+            <label>Query Type:</label>
+            <div class="input-icon">
+                <i class="fas fa-question-circle"></i>
+                <select required>
+                    <option value="General Inquiry">General Inquiry</option>
+                    <option value="Support">Support</option>
+                    <option value="Feedback">Feedback</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="input-group">
+            <label>Subject:</label>
+                <div class="input-icon">
+                <i class="fas fa-tag"></i>
+                <input type="text" required placeholder="Subject">
+            </div>
+        </div>
+
+        <div class="input-group">
+            <label>Message:</label>
+                <div class="input-icon">
+                <i class="fas fa-comment"></i>
+                <textarea type="text" required placeholder="Your Message"></textarea>
+            </div>
+        </div>
+
+        <button type="submit">Submit</button>
+
+    </form>
+</div>
+
+
+    
+</body>
+</html>

@@ -1,0 +1,73 @@
+body{
+    font-family:'Poppins', sans-serif;
+    display: flex;
+    justify-content:center;
+    align-items:center;
+    margin: 20px;
+    background:linear-gradient(to right, seagreen, lightseagreen, teal);
+}
+
+.contact-form-container{
+    background:rgba(225,225,225,0.5);
+    padding:20px;
+    border-radius:10px;
+    width:100%;
+    max-width:600px;
+}
+
+h1{
+    margin-bottom:20px;
+    font-size:2em;
+    color:#555;
+    text-align:center;
+}
+
+label{
+    display:block;
+    margin-bottom:5px;
+    font-weight:bold;
+    color:#555;
+}
+
+.input-group{
+    margin-bottom:15px;
+}
+
+.input-icon{
+    display:flex;
+    align-items:center;
+    position:relative;
+}
+
+.input-icon i{
+    position:absolute;
+    left:10px;
+    color:#aaa;
+}
+
+.input-icon input,
+.input-icon textarea,
+.input-icon select{
+    width:100%;
+    padding:10px 10px 10px 30px;
+    border:1px solid #ccc;
+    border-radius:5px;
+    font-size:1em;
+}
+
+button{
+    background:rgb(56, 165, 129);
+    color:white;
+    padding:10px 20px;
+    margin-left:230px;
+    border:none;
+    border-radius:15px;
+    cursor:pointer;
+    font-size:1em;
+    transition:background 0.3s ease-in-out, transform 0.3s ease-in-out;
+}
+
+button:hover{
+    background: seagreen;
+    transform:scale(1.05);
+}
